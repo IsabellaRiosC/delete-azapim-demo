@@ -1,0 +1,1 @@
+# delete-azapim-demo
